@@ -5,7 +5,7 @@ export const CreateBook = (props) => {
     const [name, setname] = useState("")
     const [price, setprice] = useState("")
     const [author, setauthor] = useState("")
-
+    
     const addbook  = ()=>{
         
         const bookObj = {
@@ -19,7 +19,7 @@ export const CreateBook = (props) => {
         //spread operators
         props.setbooks([...props.books,bookObj])
     }
-    
+
   return (
     <div>
         <h1>ADD book</h1>
