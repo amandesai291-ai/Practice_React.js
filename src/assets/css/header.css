@@ -1,0 +1,11 @@
+.header{
+    background-color: black;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    height: 100px;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+}
