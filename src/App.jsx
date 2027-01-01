@@ -4,13 +4,15 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import { Books } from './components/Books'
+import { Student } from './components/Student'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <div>
-      <Books></Books>
+      {/* <Books></Books> */}
+      <Student></Student>
     </div>
   )
 }
