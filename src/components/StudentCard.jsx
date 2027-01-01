@@ -1,6 +1,10 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { MyCard } from './MyCard'
 export const StudentCard = ({name, age ,marks, setAge, setName , setMarks}) => {
+
+     useEffect(() => {
+        console.log("Marks Updated:", marks);
+    }, [marks]);
 
     return (
         <div>
